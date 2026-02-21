@@ -1,6 +1,6 @@
 # Amn2652/ASP.NET-Core-blogging-API
 This project is my first backend REST API built using **ASP.NET Core Web API**. 
-The goal of this project was to learn how real-world backend systems work — including CRUD operations, authentication, DTO mapping, and clean API design.
+The goal of this project was to learn how real-world backend systems work including CRUD operations and clean API design.
 
 I come from a game development background, and this project represents my transition into backend engineering with C# and .NET.
 
